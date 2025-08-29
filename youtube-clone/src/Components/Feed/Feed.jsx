@@ -8,16 +8,18 @@ import thumbnail5 from "../../assets/thumbnail5.png";
 import thumbnail6 from "../../assets/thumbnail6.png";
 import thumbnail7 from "../../assets/thumbnail7.png";
 import thumbnail8 from "../../assets/thumbnail8.png";
+import { Link } from "react-router-dom";
+
 
 const Feed = () => {
   return (
     <div className="feed">
-      <div className="card">
+      <Link to={`video/20/2342`} className="card">
         <img src={thumbnail1} alt="" />
         <h2>welcome to the first day vlog</h2>
         <h3>Mr Beast</h3>
         <p>20k views &bull; 2days ago</p>
-      </div>
+      </Link>
       <div className="card">
         <img src={thumbnail2} alt="" />
         <h2>welcome to the first day vlog</h2>
