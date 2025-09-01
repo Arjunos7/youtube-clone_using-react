@@ -9,22 +9,88 @@ import jack from '../../assets/jack.png'
 import user_profile from '../../assets/user_profile.jpg'
 
 
-const PlayVideo = () => {
+const PlayVideo = ({videoId}) => {
   return (
     <div className='play-video'>
-        <video src={video1} controls autoPlay muted></video>
+        {/* <video src={video1} controls autoPlay muted></video> */}
+        <iframe src={`https://www.youtube.com/embed/${videoId}?autoplay=1`}  frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
         <h3>Welcome to the first vlog</h3>
         <div className='play-video-info'>
             <p>34533 Views &bull; 2 days ago</p>
             <div>
-              <span><img src={like} alt="" />125</span>
+              <span><img src={like} alt="like" />125</span>
               <span><img src={dislike} alt=""/>2</span>
               <span><img src={share} alt="" />share</span>
               <span><img src={save} alt="" />Save</span>
             </div>
         </div>
       <hr />
-    </div>
+      <div className="publisher">
+        <img src={jack} alt="" />
+        <div>
+          <p>Mr Beast</p>
+          <span>1M Subscribers</span>
+        </div>
+        <button>Subscribe</button>
+      </div>
+      <div className="vid-description">
+        <p>Subscribe for more contents</p>
+        <hr />
+        <h4>130 Comments</h4>
+        <div className="comment">
+          <img src={user_profile} alt="" />
+          <div>
+            <h3>Arjun <span> 1 day ago</span></h3>
+            <p>informative content keep going !</p>
+            <div className='comment-action'>
+              <img src={like} alt="" />
+              <span>244</span>
+              <img src={dislike} alt="" />
+            </div>
+            
+          </div>
+        </div>
+        <div className="comment">
+          <img src={user_profile} alt="" />
+          <div>
+            <h3>Arjun <span> 1 day ago</span></h3>
+            <p>informative content keep going !</p>
+            <div className='comment-action'>
+              <img src={like} alt="" />
+              <span>244</span>
+              <img src={dislike} alt="" />
+            </div>
+            
+          </div>
+        </div>
+        <div className="comment">
+          <img src={user_profile} alt="" />
+          <div>
+            <h3>Arjun <span> 1 day ago</span></h3>
+            <p>informative content keep going !</p>
+            <div className='comment-action'>
+              <img src={like} alt="" />
+              <span>244</span>
+              <img src={dislike} alt="" />
+            </div>
+            
+          </div>
+        </div>
+        <div className="comment">
+          <img src={user_profile} alt="" />
+          <div>
+            <h3>Arjun <span> 1 day ago</span></h3>
+            <p>informative content keep going !</p>
+            <div className='comment-action'>
+              <img src={like} alt="" />
+              <span>244</span>
+              <img src={dislike} alt="" />
+            </div>
+            
+          </div>
+        </div>
+      </div>
+    </div> 
   )
 }
 
